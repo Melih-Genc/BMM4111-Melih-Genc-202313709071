@@ -37,29 +37,31 @@ Deney tasarımında sınıflandırma ve regresyon için aynı, yinelenen tam sat
 
 Bu özet gerçek Colab çıktılarından derlenmiştir. Sonuçlar ve grafikler için notebook'taki değerlendirme notlarına bak.
 
-## Grafikler
+## Şekiller
 
-Notebook'ta üretilen ve proje klasöründe saklanan grafikler:
+- **Şekil 1.** Aylara göre alışverişle sonuçlanan oturum oranı.
 
-- `3.7-1.png` — Aylara göre alışverişle sonuçlanan oturum oranı.
-- `3.7-2.png` — `Revenue` gruplarına göre `ProductRelated_Duration` dağılımı.
-- `3.7-3.png` — Sayısal değişkenlerin Spearman korelasyon ısı haritası.
-- `3.7-4.png` — Sayısal değişkenlerin dağılım histogramları.
-- `6.2-1.png` — Regresyonda gerçek ve tahmin edilen değerlerin karşılaştırması.
-- `7.1-1.png` — Küme sayısı adayları için inertia ve silhouette karşılaştırması.
+  ![Şekil 1: Aylara göre Revenue oranı](figures/sekil_01_aylik_revenue_orani.png)
 
-![Aylara göre Revenue oranı](figures/3.7-1.png)
+- **Şekil 2.** Revenue gruplarına göre ProductRelated_Duration dağılımı.
 
-![ProductRelated_Duration dağılımı](figures/3.7-2.png)
+  ![Şekil 2: Ürün sayfası süreleri](figures/sekil_02_revenue_urun_suresi_kutu_grafigi.png)
 
-![Spearman korelasyon ısı haritası](figures/3.7-3.png)
+- **Şekil 3.** Sayısal değişkenlerin Spearman korelasyon ısı haritası.
 
-![Sayısal değişken histogramları](figures/3.7-4.png)
+  ![Şekil 3: Spearman korelasyonları](figures/sekil_03_spearman_korelasyon.png)
 
-![Regresyon gerçek-tahmin grafiği](figures/6.2-1.png)
+- **Şekil 4.** Sayısal değişkenlerin dağılım histogramları.
 
-![Küme sayısı karşılaştırma grafiği](figures/7.1-1.png)
+  ![Şekil 4: Sayısal dağılımlar](figures/sekil_04_sayisal_dagilimlar.png)
 
+- **Şekil 5.** Random Forest test tahminleri ve gerçek süreler.
+
+  ![Şekil 5: Test gerçek ve tahmin değerleri](figures/sekil_05_rf_test_tahmin.png)
+
+- **Şekil 6.** K-Means küme sayısı adayları için inertia ve silhouette karşılaştırması.
+
+  ![Şekil 6: K-Means karşılaştırması](figures/sekil_06_kmeans_k_karsilastirmasi.png)
 ## Lisans ve kapsam
 
 Bu proje akademik ders çalışmasıdır. CC BY 4.0 lisansı yalnızca UCI veri kümesi için geçerlidir. Bu depodaki proje kodu/notebook için ayrı bir açık kaynak lisansı belirlenmemiştir.
