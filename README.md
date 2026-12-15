@@ -63,4 +63,3 @@ Notebook'ta üretilen ve proje klasöründe saklanan grafikler:
 ## Lisans ve kapsam
 
 Bu proje akademik ders çalışmasıdır. CC BY 4.0 lisansı yalnızca UCI veri kümesi için geçerlidir. Bu depodaki proje kodu/notebook için ayrı bir açık kaynak lisansı belirlenmemiştir.
-
