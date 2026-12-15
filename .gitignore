@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment and editor files
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
